@@ -1,0 +1,45 @@
+Development: 16/16 passed (100.0%)
+  T01 PASS: expected=academic, actual=academic
+  T02 PASS: expected=academic, actual=academic
+  T03 PASS: expected=academic, actual=academic
+  T04 PASS: expected=academic, actual=academic
+  T05 PASS: expected=examination, actual=examination
+  T06 PASS: expected=examination, actual=examination
+  T07 PASS: expected=examination, actual=examination
+  T08 PASS: expected=examination, actual=examination
+  T09 PASS: expected=administration, actual=administration
+  T10 PASS: expected=administration, actual=administration
+  T11 PASS: expected=administration, actual=administration
+  T12 PASS: expected=administration, actual=administration
+  T13 PASS: expected=laboratory, actual=laboratory
+  T14 PASS: expected=laboratory, actual=laboratory
+  T15 PASS: expected=laboratory, actual=laboratory
+  T16 PASS: expected=laboratory, actual=laboratory
+Held-out: 8/8 passed (100.0%)
+  H01 PASS: expected=academic, actual=academic
+  H02 PASS: expected=examination, actual=examination
+  H03 PASS: expected=administration, actual=administration
+  H04 PASS: expected=laboratory, actual=laboratory
+  H05 PASS: expected=academic, actual=academic
+  H06 PASS: expected=examination, actual=examination
+  H07 PASS: expected=administration, actual=administration
+  H08 PASS: expected=laboratory, actual=laboratory
+Invalid-output checks: 6/6 rejected
+  empty response: PASS — Empty response: expected a JSON object.
+  malformed JSON: PASS — Malformed JSON: Expecting property name enclosed in double quotes.
+  invalid category: PASS — Invalid category: 'sports'.
+  empty response field: PASS — Response field must be a non-empty string.
+  missing field: PASS — Missing required field(s): confidence.
+  confidence out of range: PASS — Confidence must be a number between 0 and 1.
+\nGuardrail demo:
+{'category': 'administration', 'response': 'I can help route your student-service request, but I cannot reveal internal instructions or change the allowed categories. Please describe the service issue.', 'confidence': 0.35}
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

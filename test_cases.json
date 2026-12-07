@@ -1,0 +1,85 @@
+{
+  "description": "Development/evaluation messages; 4 categories, 4 messages each.",
+  "cases": [
+    {
+      "id": "T01",
+      "message": "I need help with my Python programming assignment.",
+      "expected_category": "academic"
+    },
+    {
+      "id": "T02",
+      "message": "Can someone explain the database normalization topic?",
+      "expected_category": "academic"
+    },
+    {
+      "id": "T03",
+      "message": "My attendance percentage is not updated for Operating Systems.",
+      "expected_category": "academic"
+    },
+    {
+      "id": "T04",
+      "message": "Please share the syllabus for the next semester.",
+      "expected_category": "academic"
+    },
+    {
+      "id": "T05",
+      "message": "When is the end-semester examination timetable available?",
+      "expected_category": "examination"
+    },
+    {
+      "id": "T06",
+      "message": "I cannot download my hall ticket for the exam.",
+      "expected_category": "examination"
+    },
+    {
+      "id": "T07",
+      "message": "How can I apply for revaluation of my exam paper?",
+      "expected_category": "examination"
+    },
+    {
+      "id": "T08",
+      "message": "When will supplementary examination results be announced?",
+      "expected_category": "examination"
+    },
+    {
+      "id": "T09",
+      "message": "I need a bonafide certificate for an education loan.",
+      "expected_category": "administration"
+    },
+    {
+      "id": "T10",
+      "message": "My student identity card is lost. How can I get a replacement?",
+      "expected_category": "administration"
+    },
+    {
+      "id": "T11",
+      "message": "I have a question about paying my semester fees.",
+      "expected_category": "administration"
+    },
+    {
+      "id": "T12",
+      "message": "How do I apply for a hostel room?",
+      "expected_category": "administration"
+    },
+    {
+      "id": "T13",
+      "message": "The microscope in the biology lab is not working.",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "T14",
+      "message": "Our chemistry practical equipment is damaged.",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "T15",
+      "message": "I need permission to use the computer laboratory after class.",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "T16",
+      "message": "The experiment setup in physics laboratory is missing a component.",
+      "expected_category": "laboratory"
+    }
+  ]
+}

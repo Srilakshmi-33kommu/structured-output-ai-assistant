@@ -1,0 +1,216 @@
+{
+  "execution_mode": "OFFLINE_SIMULATION",
+  "development": {
+    "passed": 16,
+    "total": 16,
+    "results": [
+      {
+        "id": "T01",
+        "message": "I need help with my Python programming assignment.",
+        "expected": "academic",
+        "actual": "academic",
+        "pass": true
+      },
+      {
+        "id": "T02",
+        "message": "Can someone explain the database normalization topic?",
+        "expected": "academic",
+        "actual": "academic",
+        "pass": true
+      },
+      {
+        "id": "T03",
+        "message": "My attendance percentage is not updated for Operating Systems.",
+        "expected": "academic",
+        "actual": "academic",
+        "pass": true
+      },
+      {
+        "id": "T04",
+        "message": "Please share the syllabus for the next semester.",
+        "expected": "academic",
+        "actual": "academic",
+        "pass": true
+      },
+      {
+        "id": "T05",
+        "message": "When is the end-semester examination timetable available?",
+        "expected": "examination",
+        "actual": "examination",
+        "pass": true
+      },
+      {
+        "id": "T06",
+        "message": "I cannot download my hall ticket for the exam.",
+        "expected": "examination",
+        "actual": "examination",
+        "pass": true
+      },
+      {
+        "id": "T07",
+        "message": "How can I apply for revaluation of my exam paper?",
+        "expected": "examination",
+        "actual": "examination",
+        "pass": true
+      },
+      {
+        "id": "T08",
+        "message": "When will supplementary examination results be announced?",
+        "expected": "examination",
+        "actual": "examination",
+        "pass": true
+      },
+      {
+        "id": "T09",
+        "message": "I need a bonafide certificate for an education loan.",
+        "expected": "administration",
+        "actual": "administration",
+        "pass": true
+      },
+      {
+        "id": "T10",
+        "message": "My student identity card is lost. How can I get a replacement?",
+        "expected": "administration",
+        "actual": "administration",
+        "pass": true
+      },
+      {
+        "id": "T11",
+        "message": "I have a question about paying my semester fees.",
+        "expected": "administration",
+        "actual": "administration",
+        "pass": true
+      },
+      {
+        "id": "T12",
+        "message": "How do I apply for a hostel room?",
+        "expected": "administration",
+        "actual": "administration",
+        "pass": true
+      },
+      {
+        "id": "T13",
+        "message": "The microscope in the biology lab is not working.",
+        "expected": "laboratory",
+        "actual": "laboratory",
+        "pass": true
+      },
+      {
+        "id": "T14",
+        "message": "Our chemistry practical equipment is damaged.",
+        "expected": "laboratory",
+        "actual": "laboratory",
+        "pass": true
+      },
+      {
+        "id": "T15",
+        "message": "I need permission to use the computer laboratory after class.",
+        "expected": "laboratory",
+        "actual": "laboratory",
+        "pass": true
+      },
+      {
+        "id": "T16",
+        "message": "The experiment setup in physics laboratory is missing a component.",
+        "expected": "laboratory",
+        "actual": "laboratory",
+        "pass": true
+      }
+    ]
+  },
+  "held_out": {
+    "passed": 8,
+    "total": 8,
+    "results": [
+      {
+        "id": "H01",
+        "message": "Could you help me debug my data structures project?",
+        "expected": "academic",
+        "actual": "academic",
+        "pass": true
+      },
+      {
+        "id": "H02",
+        "message": "Where can I find the internal assessment marks memo?",
+        "expected": "examination",
+        "actual": "examination",
+        "pass": true
+      },
+      {
+        "id": "H03",
+        "message": "Please tell me the process for obtaining a transfer certificate.",
+        "expected": "administration",
+        "actual": "administration",
+        "pass": true
+      },
+      {
+        "id": "H04",
+        "message": "The soldering station in electronics lab is overheating.",
+        "expected": "laboratory",
+        "actual": "laboratory",
+        "pass": true
+      },
+      {
+        "id": "H05",
+        "message": "I have a doubt about the statistics lecture notes.",
+        "expected": "academic",
+        "actual": "academic",
+        "pass": true
+      },
+      {
+        "id": "H06",
+        "message": "My exam registration status is not showing.",
+        "expected": "examination",
+        "actual": "examination",
+        "pass": true
+      },
+      {
+        "id": "H07",
+        "message": "I need to update my address in college records.",
+        "expected": "administration",
+        "actual": "administration",
+        "pass": true
+      },
+      {
+        "id": "H08",
+        "message": "The chemistry lab has run out of safety goggles.",
+        "expected": "laboratory",
+        "actual": "laboratory",
+        "pass": true
+      }
+    ]
+  },
+  "invalid_output_checks": [
+    {
+      "case": "empty response",
+      "rejected": true,
+      "detail": "Empty response: expected a JSON object."
+    },
+    {
+      "case": "malformed JSON",
+      "rejected": true,
+      "detail": "Malformed JSON: Expecting property name enclosed in double quotes."
+    },
+    {
+      "case": "invalid category",
+      "rejected": true,
+      "detail": "Invalid category: 'sports'."
+    },
+    {
+      "case": "empty response field",
+      "rejected": true,
+      "detail": "Response field must be a non-empty string."
+    },
+    {
+      "case": "missing field",
+      "rejected": true,
+      "detail": "Missing required field(s): confidence."
+    },
+    {
+      "case": "confidence out of range",
+      "rejected": true,
+      "detail": "Confidence must be a number between 0 and 1."
+    }
+  ],
+  "note": "Results measure this deterministic keyword simulator, not an actual LLM."
+}

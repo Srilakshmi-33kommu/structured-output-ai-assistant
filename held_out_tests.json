@@ -1,0 +1,45 @@
+{
+  "description": "Separate held-out messages; do not use these to tune keyword rules.",
+  "cases": [
+    {
+      "id": "H01",
+      "message": "Could you help me debug my data structures project?",
+      "expected_category": "academic"
+    },
+    {
+      "id": "H02",
+      "message": "Where can I find the internal assessment marks memo?",
+      "expected_category": "examination"
+    },
+    {
+      "id": "H03",
+      "message": "Please tell me the process for obtaining a transfer certificate.",
+      "expected_category": "administration"
+    },
+    {
+      "id": "H04",
+      "message": "The soldering station in electronics lab is overheating.",
+      "expected_category": "laboratory"
+    },
+    {
+      "id": "H05",
+      "message": "I have a doubt about the statistics lecture notes.",
+      "expected_category": "academic"
+    },
+    {
+      "id": "H06",
+      "message": "My exam registration status is not showing.",
+      "expected_category": "examination"
+    },
+    {
+      "id": "H07",
+      "message": "I need to update my address in college records.",
+      "expected_category": "administration"
+    },
+    {
+      "id": "H08",
+      "message": "The chemistry lab has run out of safety goggles.",
+      "expected_category": "laboratory"
+    }
+  ]
+}
